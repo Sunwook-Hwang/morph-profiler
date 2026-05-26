@@ -1,0 +1,10 @@
+name: morph
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=1.26
+  - pytest>=8.0
+  - pip
+  - pip:
+      - -e .[dev]
