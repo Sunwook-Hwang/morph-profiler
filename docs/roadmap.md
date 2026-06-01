@@ -6,6 +6,8 @@
 - NumPy backend for smoke testing and CPU baselines.
 - Boundary, square, and skinny GEMM presets.
 - Basic discontinuity detector for shape sweeps.
+- Mixed GEMM and memory-bandwidth runs with Markdown reports.
+- Boundary sensitivity scoring and candidate M tile multiple estimates.
 
 ## Phase 2: Apple M-Series
 
@@ -31,8 +33,8 @@
 ## Phase 5: Inference Reports
 
 - Heatmap output for M/N/K sweeps.
-- Boundary sensitivity scoring.
-- Candidate tile-size inference with confidence labels.
+- Broader boundary sensitivity scoring across M, N, and K.
+- Candidate tile-size inference with stronger confidence labels.
 - Roofline-style compute-vs-bandwidth probes.
 - Public, reproducible benchmark bundles.
 

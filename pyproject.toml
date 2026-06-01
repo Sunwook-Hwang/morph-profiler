@@ -21,6 +21,12 @@ dev = [
   "pytest>=8.0",
   "ruff>=0.5"
 ]
+mlx = [
+  "mlx>=0.20"
+]
+cuda = [
+  "torch>=2.0"
+]
 
 [project.scripts]
 morph = "morph.cli:main"

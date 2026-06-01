@@ -19,6 +19,8 @@ Morph treats hardware characterization as evidence gathering. A result should sa
 ## Inference Rules
 
 - A throughput jump near a repeated dimension multiple can suggest tile or vector granularity.
+- Morph reports candidate tile boundaries as hints, not facts, and includes the
+  latency ratio that triggered the candidate.
 - A slope change as working-set size grows can suggest a cache or SRAM boundary.
 - A severe non-multiple penalty can suggest alignment, padding, or kernel-selection effects.
 - Backend/compiler effects should be named explicitly instead of attributed directly to hardware.
